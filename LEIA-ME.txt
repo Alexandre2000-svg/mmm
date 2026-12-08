@@ -1,0 +1,9 @@
+MECÂNICA TEIXEIRA
+Sistema: Oficina Mecânica
+
+Como usar: abra o arquivo index.html no navegador (Chrome, Edge, Firefox ou Safari).
+Para usar no celular e instalar como aplicativo, publique esta pasta num site grátis:
+o passo a passo está na versão digital do produto, capítulo "Publicar na internet".
+
+Os dados ficam salvos no próprio aparelho, no navegador. Faça backup em "Marca e backup".
+Nome, cores e logo já vêm configurados; dá para ajustar na tela "Marca e backup".
